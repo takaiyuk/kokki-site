@@ -1,0 +1,1188 @@
+{
+  "license": "ODbL-1.0 (https://opendatacommons.org/licenses/odbl/1-0/)",
+  "source": "Derived from world-countries by Mohammed Le Doze (https://github.com/mledoze/countries), ODbL 1.0",
+  "fields": {
+    "num": "ISO 3166-1 numeric code (Kosovo: map feature name)",
+    "lat": "latitude",
+    "lng": "longitude",
+    "subregion": "subregion"
+  },
+  "countries": {
+    "jp": {
+      "num": "392",
+      "lat": 36,
+      "lng": 138,
+      "subregion": "Eastern Asia"
+    },
+    "us": {
+      "num": "840",
+      "lat": 38,
+      "lng": -97,
+      "subregion": "North America"
+    },
+    "gb": {
+      "num": "826",
+      "lat": 54,
+      "lng": -2,
+      "subregion": "Northern Europe"
+    },
+    "fr": {
+      "num": "250",
+      "lat": 46,
+      "lng": 2,
+      "subregion": "Western Europe"
+    },
+    "de": {
+      "num": "276",
+      "lat": 51,
+      "lng": 9,
+      "subregion": "Western Europe"
+    },
+    "it": {
+      "num": "380",
+      "lat": 42.83333333,
+      "lng": 12.83333333,
+      "subregion": "Southern Europe"
+    },
+    "cn": {
+      "num": "156",
+      "lat": 35,
+      "lng": 105,
+      "subregion": "Eastern Asia"
+    },
+    "kr": {
+      "num": "410",
+      "lat": 37,
+      "lng": 127.5,
+      "subregion": "Eastern Asia"
+    },
+    "ca": {
+      "num": "124",
+      "lat": 60,
+      "lng": -95,
+      "subregion": "North America"
+    },
+    "br": {
+      "num": "076",
+      "lat": -10,
+      "lng": -55,
+      "subregion": "South America"
+    },
+    "au": {
+      "num": "036",
+      "lat": -27,
+      "lng": 133,
+      "subregion": "Australia and New Zealand"
+    },
+    "in": {
+      "num": "356",
+      "lat": 20,
+      "lng": 77,
+      "subregion": "Southern Asia"
+    },
+    "es": {
+      "num": "724",
+      "lat": 40,
+      "lng": -4,
+      "subregion": "Southern Europe"
+    },
+    "ru": {
+      "num": "643",
+      "lat": 60,
+      "lng": 100,
+      "subregion": "Eastern Europe"
+    },
+    "mx": {
+      "num": "484",
+      "lat": 23,
+      "lng": -102,
+      "subregion": "North America"
+    },
+    "eg": {
+      "num": "818",
+      "lat": 27,
+      "lng": 30,
+      "subregion": "Northern Africa"
+    },
+    "ch": {
+      "num": "756",
+      "lat": 47,
+      "lng": 8,
+      "subregion": "Western Europe"
+    },
+    "se": {
+      "num": "752",
+      "lat": 62,
+      "lng": 15,
+      "subregion": "Northern Europe"
+    },
+    "th": {
+      "num": "764",
+      "lat": 15,
+      "lng": 100,
+      "subregion": "South-Eastern Asia"
+    },
+    "ke": {
+      "num": "404",
+      "lat": 1,
+      "lng": 38,
+      "subregion": "Eastern Africa"
+    },
+    "gr": {
+      "num": "300",
+      "lat": 39,
+      "lng": 22,
+      "subregion": "Southern Europe"
+    },
+    "tr": {
+      "num": "792",
+      "lat": 39,
+      "lng": 35,
+      "subregion": "Western Asia"
+    },
+    "ar": {
+      "num": "032",
+      "lat": -34,
+      "lng": -64,
+      "subregion": "South America"
+    },
+    "nz": {
+      "num": "554",
+      "lat": -41,
+      "lng": 174,
+      "subregion": "Australia and New Zealand"
+    },
+    "nl": {
+      "num": "528",
+      "lat": 52.5,
+      "lng": 5.75,
+      "subregion": "Western Europe"
+    },
+    "be": {
+      "num": "056",
+      "lat": 50.83333333,
+      "lng": 4,
+      "subregion": "Western Europe"
+    },
+    "pt": {
+      "num": "620",
+      "lat": 39.5,
+      "lng": -8,
+      "subregion": "Southern Europe"
+    },
+    "no": {
+      "num": "578",
+      "lat": 62,
+      "lng": 10,
+      "subregion": "Northern Europe"
+    },
+    "fi": {
+      "num": "246",
+      "lat": 64,
+      "lng": 26,
+      "subregion": "Northern Europe"
+    },
+    "dk": {
+      "num": "208",
+      "lat": 56,
+      "lng": 10,
+      "subregion": "Northern Europe"
+    },
+    "ie": {
+      "num": "372",
+      "lat": 53,
+      "lng": -8,
+      "subregion": "Northern Europe"
+    },
+    "at": {
+      "num": "040",
+      "lat": 47.33333333,
+      "lng": 13.33333333,
+      "subregion": "Central Europe"
+    },
+    "pl": {
+      "num": "616",
+      "lat": 52,
+      "lng": 20,
+      "subregion": "Central Europe"
+    },
+    "vn": {
+      "num": "704",
+      "lat": 16.16666666,
+      "lng": 107.83333333,
+      "subregion": "South-Eastern Asia"
+    },
+    "ph": {
+      "num": "608",
+      "lat": 13,
+      "lng": 122,
+      "subregion": "South-Eastern Asia"
+    },
+    "sg": {
+      "num": "702",
+      "lat": 1.36666666,
+      "lng": 103.8,
+      "subregion": "South-Eastern Asia"
+    },
+    "my": {
+      "num": "458",
+      "lat": 2.5,
+      "lng": 112.5,
+      "subregion": "South-Eastern Asia"
+    },
+    "sa": {
+      "num": "682",
+      "lat": 25,
+      "lng": 45,
+      "subregion": "Western Asia"
+    },
+    "za": {
+      "num": "710",
+      "lat": -29,
+      "lng": 24,
+      "subregion": "Southern Africa"
+    },
+    "ng": {
+      "num": "566",
+      "lat": 10,
+      "lng": 8,
+      "subregion": "Western Africa"
+    },
+    "gh": {
+      "num": "288",
+      "lat": 8,
+      "lng": -2,
+      "subregion": "Western Africa"
+    },
+    "pe": {
+      "num": "604",
+      "lat": -10,
+      "lng": -76,
+      "subregion": "South America"
+    },
+    "cl": {
+      "num": "152",
+      "lat": -30,
+      "lng": -71,
+      "subregion": "South America"
+    },
+    "co": {
+      "num": "170",
+      "lat": 4,
+      "lng": -72,
+      "subregion": "South America"
+    },
+    "cu": {
+      "num": "192",
+      "lat": 21.5,
+      "lng": -80,
+      "subregion": "Caribbean"
+    },
+    "jm": {
+      "num": "388",
+      "lat": 18.25,
+      "lng": -77.5,
+      "subregion": "Caribbean"
+    },
+    "np": {
+      "num": "524",
+      "lat": 28,
+      "lng": 84,
+      "subregion": "Southern Asia"
+    },
+    "mn": {
+      "num": "496",
+      "lat": 46,
+      "lng": 105,
+      "subregion": "Eastern Asia"
+    },
+    "td": {
+      "num": "148",
+      "lat": 15,
+      "lng": 19,
+      "subregion": "Middle Africa"
+    },
+    "ro": {
+      "num": "642",
+      "lat": 46,
+      "lng": 25,
+      "subregion": "Southeast Europe"
+    },
+    "md": {
+      "num": "498",
+      "lat": 47,
+      "lng": 29,
+      "subregion": "Eastern Europe"
+    },
+    "ad": {
+      "num": "020",
+      "lat": 42.5,
+      "lng": 1.5,
+      "subregion": "Southern Europe"
+    },
+    "id": {
+      "num": "360",
+      "lat": -5,
+      "lng": 120,
+      "subregion": "South-Eastern Asia"
+    },
+    "mc": {
+      "num": "492",
+      "lat": 43.73333333,
+      "lng": 7.4,
+      "subregion": "Western Europe"
+    },
+    "lu": {
+      "num": "442",
+      "lat": 49.75,
+      "lng": 6.16666666,
+      "subregion": "Western Europe"
+    },
+    "ci": {
+      "num": "384",
+      "lat": 8,
+      "lng": -5,
+      "subregion": "Western Africa"
+    },
+    "ml": {
+      "num": "466",
+      "lat": 17,
+      "lng": -4,
+      "subregion": "Western Africa"
+    },
+    "gn": {
+      "num": "324",
+      "lat": 11,
+      "lng": -10,
+      "subregion": "Western Africa"
+    },
+    "sn": {
+      "num": "686",
+      "lat": 14,
+      "lng": -14,
+      "subregion": "Western Africa"
+    },
+    "cm": {
+      "num": "120",
+      "lat": 6,
+      "lng": 12,
+      "subregion": "Middle Africa"
+    },
+    "ve": {
+      "num": "862",
+      "lat": 8,
+      "lng": -66,
+      "subregion": "South America"
+    },
+    "ec": {
+      "num": "218",
+      "lat": -2,
+      "lng": -77.5,
+      "subregion": "South America"
+    },
+    "si": {
+      "num": "705",
+      "lat": 46.11666666,
+      "lng": 14.81666666,
+      "subregion": "Central Europe"
+    },
+    "sk": {
+      "num": "703",
+      "lat": 48.66666666,
+      "lng": 19.5,
+      "subregion": "Central Europe"
+    },
+    "ht": {
+      "num": "332",
+      "lat": 19,
+      "lng": -72.41666666,
+      "subregion": "Caribbean"
+    },
+    "li": {
+      "num": "438",
+      "lat": 47.26666666,
+      "lng": 9.53333333,
+      "subregion": "Western Europe"
+    },
+    "ki": {
+      "num": "296",
+      "lat": 1.41666666,
+      "lng": 173,
+      "subregion": "Micronesia"
+    },
+    "bt": {
+      "num": "064",
+      "lat": 27.5,
+      "lng": 90.5,
+      "subregion": "Southern Asia"
+    },
+    "ls": {
+      "num": "426",
+      "lat": -29.5,
+      "lng": 28.5,
+      "subregion": "Southern Africa"
+    },
+    "sz": {
+      "num": "748",
+      "lat": -26.5,
+      "lng": 31.5,
+      "subregion": "Southern Africa"
+    },
+    "kz": {
+      "num": "398",
+      "lat": 48,
+      "lng": 68,
+      "subregion": "Central Asia"
+    },
+    "kg": {
+      "num": "417",
+      "lat": 41,
+      "lng": 75,
+      "subregion": "Central Asia"
+    },
+    "bh": {
+      "num": "048",
+      "lat": 26,
+      "lng": 50.55,
+      "subregion": "Western Asia"
+    },
+    "qa": {
+      "num": "634",
+      "lat": 25.5,
+      "lng": 51.25,
+      "subregion": "Western Asia"
+    },
+    "is": {
+      "num": "352",
+      "lat": 65,
+      "lng": -18,
+      "subregion": "Northern Europe"
+    },
+    "uy": {
+      "num": "858",
+      "lat": -33,
+      "lng": -56,
+      "subregion": "South America"
+    },
+    "hn": {
+      "num": "340",
+      "lat": 15,
+      "lng": -86.5,
+      "subregion": "Central America"
+    },
+    "sv": {
+      "num": "222",
+      "lat": 13.83333333,
+      "lng": -88.91666666,
+      "subregion": "Central America"
+    },
+    "ni": {
+      "num": "558",
+      "lat": 13,
+      "lng": -85,
+      "subregion": "Central America"
+    },
+    "bd": {
+      "num": "050",
+      "lat": 24,
+      "lng": 90,
+      "subregion": "Southern Asia"
+    },
+    "kh": {
+      "num": "116",
+      "lat": 13,
+      "lng": 105,
+      "subregion": "South-Eastern Asia"
+    },
+    "ir": {
+      "num": "364",
+      "lat": 32,
+      "lng": 53,
+      "subregion": "Southern Asia"
+    },
+    "il": {
+      "num": "376",
+      "lat": 31.47,
+      "lng": 35.13,
+      "subregion": "Western Asia"
+    },
+    "lb": {
+      "num": "422",
+      "lat": 33.83333333,
+      "lng": 35.83333333,
+      "subregion": "Western Asia"
+    },
+    "kp": {
+      "num": "408",
+      "lat": 40,
+      "lng": 127,
+      "subregion": "Eastern Asia"
+    },
+    "pk": {
+      "num": "586",
+      "lat": 30,
+      "lng": 70,
+      "subregion": "Southern Asia"
+    },
+    "lk": {
+      "num": "144",
+      "lat": 7,
+      "lng": 81,
+      "subregion": "Southern Asia"
+    },
+    "ae": {
+      "num": "784",
+      "lat": 24,
+      "lng": 54,
+      "subregion": "Western Asia"
+    },
+    "af": {
+      "num": "004",
+      "lat": 33,
+      "lng": 65,
+      "subregion": "Southern Asia"
+    },
+    "am": {
+      "num": "051",
+      "lat": 40,
+      "lng": 45,
+      "subregion": "Western Asia"
+    },
+    "az": {
+      "num": "031",
+      "lat": 40.5,
+      "lng": 47.5,
+      "subregion": "Western Asia"
+    },
+    "ge": {
+      "num": "268",
+      "lat": 42,
+      "lng": 43.5,
+      "subregion": "Western Asia"
+    },
+    "bn": {
+      "num": "096",
+      "lat": 4.5,
+      "lng": 114.66666666,
+      "subregion": "South-Eastern Asia"
+    },
+    "iq": {
+      "num": "368",
+      "lat": 33,
+      "lng": 44,
+      "subregion": "Western Asia"
+    },
+    "jo": {
+      "num": "400",
+      "lat": 31,
+      "lng": 36,
+      "subregion": "Western Asia"
+    },
+    "kw": {
+      "num": "414",
+      "lat": 29.5,
+      "lng": 45.75,
+      "subregion": "Western Asia"
+    },
+    "la": {
+      "num": "418",
+      "lat": 18,
+      "lng": 105,
+      "subregion": "South-Eastern Asia"
+    },
+    "mv": {
+      "num": "462",
+      "lat": 3.25,
+      "lng": 73,
+      "subregion": "Southern Asia"
+    },
+    "mm": {
+      "num": "104",
+      "lat": 22,
+      "lng": 98,
+      "subregion": "South-Eastern Asia"
+    },
+    "om": {
+      "num": "512",
+      "lat": 21,
+      "lng": 57,
+      "subregion": "Western Asia"
+    },
+    "ps": {
+      "num": "275",
+      "lat": 31.9,
+      "lng": 35.2,
+      "subregion": "Western Asia"
+    },
+    "sy": {
+      "num": "760",
+      "lat": 35,
+      "lng": 38,
+      "subregion": "Western Asia"
+    },
+    "tj": {
+      "num": "762",
+      "lat": 39,
+      "lng": 71,
+      "subregion": "Central Asia"
+    },
+    "tl": {
+      "num": "626",
+      "lat": -8.83333333,
+      "lng": 125.91666666,
+      "subregion": "South-Eastern Asia"
+    },
+    "tm": {
+      "num": "795",
+      "lat": 40,
+      "lng": 60,
+      "subregion": "Central Asia"
+    },
+    "uz": {
+      "num": "860",
+      "lat": 41,
+      "lng": 64,
+      "subregion": "Central Asia"
+    },
+    "ye": {
+      "num": "887",
+      "lat": 15,
+      "lng": 48,
+      "subregion": "Western Asia"
+    },
+    "ua": {
+      "num": "804",
+      "lat": 49,
+      "lng": 32,
+      "subregion": "Eastern Europe"
+    },
+    "hr": {
+      "num": "191",
+      "lat": 45.16666666,
+      "lng": 15.5,
+      "subregion": "Southeast Europe"
+    },
+    "cz": {
+      "num": "203",
+      "lat": 49.75,
+      "lng": 15.5,
+      "subregion": "Central Europe"
+    },
+    "hu": {
+      "num": "348",
+      "lat": 47,
+      "lng": 20,
+      "subregion": "Central Europe"
+    },
+    "cy": {
+      "num": "196",
+      "lat": 35,
+      "lng": 33,
+      "subregion": "Southern Europe"
+    },
+    "va": {
+      "num": "336",
+      "lat": 41.9,
+      "lng": 12.45,
+      "subregion": "Southern Europe"
+    },
+    "al": {
+      "num": "008",
+      "lat": 41,
+      "lng": 20,
+      "subregion": "Southeast Europe"
+    },
+    "by": {
+      "num": "112",
+      "lat": 53,
+      "lng": 28,
+      "subregion": "Eastern Europe"
+    },
+    "ba": {
+      "num": "070",
+      "lat": 44,
+      "lng": 18,
+      "subregion": "Southeast Europe"
+    },
+    "bg": {
+      "num": "100",
+      "lat": 43,
+      "lng": 25,
+      "subregion": "Southeast Europe"
+    },
+    "ee": {
+      "num": "233",
+      "lat": 59,
+      "lng": 26,
+      "subregion": "Northern Europe"
+    },
+    "xk": {
+      "num": "Kosovo",
+      "lat": 42.666667,
+      "lng": 21.166667,
+      "subregion": "Southeast Europe"
+    },
+    "lv": {
+      "num": "428",
+      "lat": 57,
+      "lng": 25,
+      "subregion": "Northern Europe"
+    },
+    "lt": {
+      "num": "440",
+      "lat": 56,
+      "lng": 24,
+      "subregion": "Northern Europe"
+    },
+    "mt": {
+      "num": "470",
+      "lat": 35.83333333,
+      "lng": 14.58333333,
+      "subregion": "Southern Europe"
+    },
+    "me": {
+      "num": "499",
+      "lat": 42.5,
+      "lng": 19.3,
+      "subregion": "Southeast Europe"
+    },
+    "mk": {
+      "num": "807",
+      "lat": 41.83333333,
+      "lng": 22,
+      "subregion": "Southeast Europe"
+    },
+    "rs": {
+      "num": "688",
+      "lat": 44,
+      "lng": 21,
+      "subregion": "Southeast Europe"
+    },
+    "sm": {
+      "num": "674",
+      "lat": 43.76666666,
+      "lng": 12.41666666,
+      "subregion": "Southern Europe"
+    },
+    "dm": {
+      "num": "212",
+      "lat": 15.41666666,
+      "lng": -61.33333333,
+      "subregion": "Caribbean"
+    },
+    "mh": {
+      "num": "584",
+      "lat": 9,
+      "lng": 168,
+      "subregion": "Micronesia"
+    },
+    "dz": {
+      "num": "012",
+      "lat": 28,
+      "lng": 3,
+      "subregion": "Northern Africa"
+    },
+    "ao": {
+      "num": "024",
+      "lat": -12.5,
+      "lng": 18.5,
+      "subregion": "Middle Africa"
+    },
+    "ug": {
+      "num": "800",
+      "lat": 1,
+      "lng": 32,
+      "subregion": "Eastern Africa"
+    },
+    "et": {
+      "num": "231",
+      "lat": 8,
+      "lng": 38,
+      "subregion": "Eastern Africa"
+    },
+    "er": {
+      "num": "232",
+      "lat": 15,
+      "lng": 39,
+      "subregion": "Eastern Africa"
+    },
+    "cv": {
+      "num": "132",
+      "lat": 16,
+      "lng": -24,
+      "subregion": "Western Africa"
+    },
+    "ga": {
+      "num": "266",
+      "lat": -1,
+      "lng": 11.75,
+      "subregion": "Middle Africa"
+    },
+    "gm": {
+      "num": "270",
+      "lat": 13.46666666,
+      "lng": -16.56666666,
+      "subregion": "Western Africa"
+    },
+    "gw": {
+      "num": "624",
+      "lat": 12,
+      "lng": -15,
+      "subregion": "Western Africa"
+    },
+    "km": {
+      "num": "174",
+      "lat": -12.16666666,
+      "lng": 44.25,
+      "subregion": "Eastern Africa"
+    },
+    "cg": {
+      "num": "178",
+      "lat": -1,
+      "lng": 15,
+      "subregion": "Middle Africa"
+    },
+    "cd": {
+      "num": "180",
+      "lat": 0,
+      "lng": 25,
+      "subregion": "Middle Africa"
+    },
+    "st": {
+      "num": "678",
+      "lat": 1,
+      "lng": 7,
+      "subregion": "Middle Africa"
+    },
+    "zm": {
+      "num": "894",
+      "lat": -15,
+      "lng": 30,
+      "subregion": "Eastern Africa"
+    },
+    "sl": {
+      "num": "694",
+      "lat": 8.5,
+      "lng": -11.5,
+      "subregion": "Western Africa"
+    },
+    "dj": {
+      "num": "262",
+      "lat": 11.5,
+      "lng": 43,
+      "subregion": "Eastern Africa"
+    },
+    "zw": {
+      "num": "716",
+      "lat": -20,
+      "lng": 30,
+      "subregion": "Eastern Africa"
+    },
+    "sd": {
+      "num": "729",
+      "lat": 15,
+      "lng": 30,
+      "subregion": "Northern Africa"
+    },
+    "sc": {
+      "num": "690",
+      "lat": -4.58333333,
+      "lng": 55.66666666,
+      "subregion": "Eastern Africa"
+    },
+    "so": {
+      "num": "706",
+      "lat": 10,
+      "lng": 49,
+      "subregion": "Eastern Africa"
+    },
+    "tz": {
+      "num": "834",
+      "lat": -6,
+      "lng": 35,
+      "subregion": "Eastern Africa"
+    },
+    "tn": {
+      "num": "788",
+      "lat": 34,
+      "lng": 9,
+      "subregion": "Northern Africa"
+    },
+    "tg": {
+      "num": "768",
+      "lat": 8,
+      "lng": 1.16666666,
+      "subregion": "Western Africa"
+    },
+    "na": {
+      "num": "516",
+      "lat": -22,
+      "lng": 17,
+      "subregion": "Southern Africa"
+    },
+    "ne": {
+      "num": "562",
+      "lat": 16,
+      "lng": 8,
+      "subregion": "Western Africa"
+    },
+    "bf": {
+      "num": "854",
+      "lat": 13,
+      "lng": -2,
+      "subregion": "Western Africa"
+    },
+    "bi": {
+      "num": "108",
+      "lat": -3.5,
+      "lng": 30,
+      "subregion": "Eastern Africa"
+    },
+    "bj": {
+      "num": "204",
+      "lat": 9.5,
+      "lng": 2.25,
+      "subregion": "Western Africa"
+    },
+    "bw": {
+      "num": "072",
+      "lat": -22,
+      "lng": 24,
+      "subregion": "Southern Africa"
+    },
+    "mg": {
+      "num": "450",
+      "lat": -20,
+      "lng": 47,
+      "subregion": "Eastern Africa"
+    },
+    "mw": {
+      "num": "454",
+      "lat": -13.5,
+      "lng": 34,
+      "subregion": "Eastern Africa"
+    },
+    "mu": {
+      "num": "480",
+      "lat": -20.28333333,
+      "lng": 57.55,
+      "subregion": "Eastern Africa"
+    },
+    "mr": {
+      "num": "478",
+      "lat": 20,
+      "lng": -12,
+      "subregion": "Western Africa"
+    },
+    "mz": {
+      "num": "508",
+      "lat": -18.25,
+      "lng": 35,
+      "subregion": "Eastern Africa"
+    },
+    "ma": {
+      "num": "504",
+      "lat": 32,
+      "lng": -5,
+      "subregion": "Northern Africa"
+    },
+    "ly": {
+      "num": "434",
+      "lat": 25,
+      "lng": 17,
+      "subregion": "Northern Africa"
+    },
+    "lr": {
+      "num": "430",
+      "lat": 6.5,
+      "lng": -9.5,
+      "subregion": "Western Africa"
+    },
+    "rw": {
+      "num": "646",
+      "lat": -2,
+      "lng": 30,
+      "subregion": "Eastern Africa"
+    },
+    "gq": {
+      "num": "226",
+      "lat": 2,
+      "lng": 10,
+      "subregion": "Middle Africa"
+    },
+    "cf": {
+      "num": "140",
+      "lat": 7,
+      "lng": 21,
+      "subregion": "Middle Africa"
+    },
+    "ss": {
+      "num": "728",
+      "lat": 7,
+      "lng": 30,
+      "subregion": "Middle Africa"
+    },
+    "ag": {
+      "num": "028",
+      "lat": 17.05,
+      "lng": -61.8,
+      "subregion": "Caribbean"
+    },
+    "gt": {
+      "num": "320",
+      "lat": 15.5,
+      "lng": -90.25,
+      "subregion": "Central America"
+    },
+    "gd": {
+      "num": "308",
+      "lat": 12.11666666,
+      "lng": -61.66666666,
+      "subregion": "Caribbean"
+    },
+    "cr": {
+      "num": "188",
+      "lat": 10,
+      "lng": -84,
+      "subregion": "Central America"
+    },
+    "kn": {
+      "num": "659",
+      "lat": 17.33333333,
+      "lng": -62.75,
+      "subregion": "Caribbean"
+    },
+    "vc": {
+      "num": "670",
+      "lat": 13.25,
+      "lng": -61.2,
+      "subregion": "Caribbean"
+    },
+    "lc": {
+      "num": "662",
+      "lat": 13.88333333,
+      "lng": -60.96666666,
+      "subregion": "Caribbean"
+    },
+    "do": {
+      "num": "214",
+      "lat": 19,
+      "lng": -70.66666666,
+      "subregion": "Caribbean"
+    },
+    "tt": {
+      "num": "780",
+      "lat": 11,
+      "lng": -61,
+      "subregion": "Caribbean"
+    },
+    "pa": {
+      "num": "591",
+      "lat": 9,
+      "lng": -80,
+      "subregion": "Central America"
+    },
+    "bs": {
+      "num": "044",
+      "lat": 24.25,
+      "lng": -76,
+      "subregion": "Caribbean"
+    },
+    "bb": {
+      "num": "052",
+      "lat": 13.16666666,
+      "lng": -59.53333333,
+      "subregion": "Caribbean"
+    },
+    "bz": {
+      "num": "084",
+      "lat": 17.25,
+      "lng": -88.75,
+      "subregion": "Central America"
+    },
+    "gy": {
+      "num": "328",
+      "lat": 5,
+      "lng": -59,
+      "subregion": "South America"
+    },
+    "sr": {
+      "num": "740",
+      "lat": 4,
+      "lng": -56,
+      "subregion": "South America"
+    },
+    "py": {
+      "num": "600",
+      "lat": -23,
+      "lng": -58,
+      "subregion": "South America"
+    },
+    "bo": {
+      "num": "068",
+      "lat": -17,
+      "lng": -65,
+      "subregion": "South America"
+    },
+    "ws": {
+      "num": "882",
+      "lat": -13.58333333,
+      "lng": -172.33333333,
+      "subregion": "Polynesia"
+    },
+    "sb": {
+      "num": "090",
+      "lat": -8,
+      "lng": 159,
+      "subregion": "Melanesia"
+    },
+    "tv": {
+      "num": "798",
+      "lat": -8,
+      "lng": 178,
+      "subregion": "Polynesia"
+    },
+    "to": {
+      "num": "776",
+      "lat": -20,
+      "lng": -175,
+      "subregion": "Polynesia"
+    },
+    "nr": {
+      "num": "520",
+      "lat": -0.53333333,
+      "lng": 166.91666666,
+      "subregion": "Micronesia"
+    },
+    "vu": {
+      "num": "548",
+      "lat": -16,
+      "lng": 167,
+      "subregion": "Melanesia"
+    },
+    "pg": {
+      "num": "598",
+      "lat": -6,
+      "lng": 147,
+      "subregion": "Melanesia"
+    },
+    "pw": {
+      "num": "585",
+      "lat": 7.5,
+      "lng": 134.5,
+      "subregion": "Micronesia"
+    },
+    "fj": {
+      "num": "242",
+      "lat": -18,
+      "lng": 175,
+      "subregion": "Melanesia"
+    },
+    "fm": {
+      "num": "583",
+      "lat": 6.91666666,
+      "lng": 158.25,
+      "subregion": "Micronesia"
+    }
+  }
+}
