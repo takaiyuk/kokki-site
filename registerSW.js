@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/kokki-site/sw.js', { scope: '/kokki-site/' })})}
